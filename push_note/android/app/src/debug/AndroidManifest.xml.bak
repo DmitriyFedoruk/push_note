@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug: no launcher on MainActivity — otherwise icon swap never shows on the home screen.
+         `flutter run` starts com.dev.push_note.MainActivity directly (activity is exported). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>

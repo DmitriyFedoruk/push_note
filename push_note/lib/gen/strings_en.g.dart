@@ -60,6 +60,9 @@ class Translations with BaseTranslations<AppLocale, Translations> {
 	/// en: 'Language'
 	String get language => 'Language';
 
+	/// en: 'App icon'
+	String get appIcon => 'App icon';
+
 	/// en: 'Add now'
 	String get addNow => 'Add now';
 
@@ -138,6 +141,7 @@ extension on Translations {
 			'gradient' => 'Gradient',
 			'timeFormat' => 'Time format',
 			'language' => 'Language',
+			'appIcon' => 'App icon',
 			'addNow' => 'Add now',
 			'reschedule' => 'Reschedule',
 			'remove' => 'Remove',

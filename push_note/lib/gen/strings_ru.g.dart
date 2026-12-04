@@ -44,6 +44,7 @@ class TranslationsRu with BaseTranslations<AppLocale, Translations> implements T
 	@override String get gradient => 'Градиент';
 	@override String get timeFormat => 'Формат времени';
 	@override String get language => 'Язык';
+	@override String get appIcon => 'Иконка приложения';
 	@override String get addNow => 'Добавить';
 	@override String get reschedule => 'Перенести';
 	@override String get remove => 'Удалить';
@@ -81,6 +82,7 @@ extension on TranslationsRu {
 			'gradient' => 'Градиент',
 			'timeFormat' => 'Формат времени',
 			'language' => 'Язык',
+			'appIcon' => 'Иконка приложения',
 			'addNow' => 'Добавить',
 			'reschedule' => 'Перенести',
 			'remove' => 'Удалить',

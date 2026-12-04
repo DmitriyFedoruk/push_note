@@ -5,6 +5,7 @@
   "gradient": "Градиент",
   "timeFormat": "Формат времени",
   "language": "Язык", 
+  "appIcon": "Иконка приложения",
   "addNow": "Добавить",
   "reschedule":"Перенести",
   "remove":"Удалить",

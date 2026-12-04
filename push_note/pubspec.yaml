@@ -1,7 +1,7 @@
 name: push_note
 description: "A new Flutter project."
 publish_to: 'none'
-version: 0.9.1+9
+version: 1.0.0+10
 
 environment:
   sdk: ^3.5.4
@@ -30,7 +30,7 @@ dependencies:
   flutter_timezone: ^5.1.1
   adaptive_theme: ^3.8.0
   permission_handler: ^13.0.2
-  toastification: ^3.2.0
+  toastification: ^3.2.2
   speech_to_text: ^7.5.0
   #Animate for state when record audio
   avatar_glow: ^3.0.1
@@ -39,6 +39,7 @@ dependencies:
   material_ui: ^1.7.0
   flutter_localizations:
     sdk: flutter
+  dynamic_app_icon_flutter_plus: ^2.2.1
 
 
 dev_dependencies:
@@ -50,13 +51,10 @@ dev_dependencies:
   slang_build_runner: ^4.19.0
 
 flutter_launcher_icons:
-  android: "ic_launcher"
+  android: "ic_launcher4"
   ios: true
-  remove_alpha_ios: true
-  image_path: "assets/logo.png"
+  image_path: "assets/logo4.png"
   min_sdk_android: 24 
-  adaptive_icon_background: "#BFD7EA"
-  adaptive_icon_foreground: "assets/logo.png"
 
 flutter:
   uses-material-design: true

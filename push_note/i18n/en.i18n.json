@@ -5,6 +5,7 @@
   "gradient": "Gradient",
   "timeFormat": "Time format",
   "language": "Language", 
+  "appIcon": "App icon",
   "addNow": "Add now",
   "reschedule":"Reschedule",
   "remove":"Remove",
